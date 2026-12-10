@@ -1,9 +1,10 @@
 const menuButton = document.querySelector('.menu-toggle');
 const mobileMenu = document.querySelector('#mobile-menu');
+const isEnglish = document.documentElement.lang === 'en';
 
 function setMenuOpen(open) {
   menuButton.setAttribute('aria-expanded', String(open));
-  menuButton.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  menuButton.setAttribute('aria-label', open ? (isEnglish ? 'Close menu' : 'Cerrar menú') : (isEnglish ? 'Open menu' : 'Abrir menú'));
   mobileMenu.hidden = !open;
 }
 
@@ -22,6 +23,6 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-window.matchMedia('(min-width: 761px)').addEventListener('change', (event) => {
+window.matchMedia('(min-width: 861px)').addEventListener('change', (event) => {
   if (event.matches) setMenuOpen(false);
 });
