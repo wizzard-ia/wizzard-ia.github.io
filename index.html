@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MediWizz | Software para consultorios y clínicas</title>
-<meta name="description" content="MediWizz crea software de gestión para consultorios y clínicas en Bolivia: sistema de escritorio que funciona sin internet y app Android para pacientes.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312344a'/%3E%3Cpath d='M28 14h8v14h14v8H36v14h-8V36H14v-8h14z' fill='%232bb39a'/%3E%3Ccircle cx='48' cy='16' r='5' fill='%23f5c451'/%3E%3C/svg%3E">
+<title>Wizzard AI | Software a la medida para su negocio</title>
+<meta name="description" content="Wizzard AI crea software como servicio para empresas en Bolivia: salud, transporte, seguridad y soluciones a la medida, con apps de escritorio, web y Android.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312344a'/%3E%3Cpath d='M12 18l8 28 12-20 12 20 8-28' fill='none' stroke='%232bb39a' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='12' r='5' fill='%23f5c451'/%3E%3C/svg%3E">
 <style>
 :root{--navy:#12344a;--navy2:#0c2535;--teal:#2bb39a;--teal-soft:#e3f5f0;--gold:#f5c451;--ink:#1d2a33;--muted:#5b6b76;--bg:#f4f7f9;--line:#dfe6ea}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -19,6 +19,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;heigh
 nav a{color:#cfe3ea;text-decoration:none;margin-left:22px;font-size:.95rem}
 nav a:hover{color:#fff}
 .btn{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:10px}
+.btn{white-space:nowrap}
 .btn:hover{background:#239a84}
 .btn.ghost{background:transparent;border:2px solid rgba(255,255,255,.4)}
 .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:80px 0 90px}
@@ -44,6 +45,10 @@ h2{font-size:2rem;margin:6px 0 14px;color:var(--navy)}
 .icon svg{width:24px;height:24px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .product{border-top:5px solid var(--teal)}
 .product.gyn{border-top-color:#c86b98}
+.product.tr{border-top-color:#4a7fd6}
+.product.sec{border-top-color:#e08a3c}
+.product.custom{border-top-color:#8a63c9}
+.soon{background:#fff4e0!important;color:#a8641a!important}
 .tag{display:inline-block;font-size:.78rem;font-weight:700;background:var(--teal-soft);color:#1b7f6c;padding:3px 10px;border-radius:20px;margin-bottom:10px}
 .product.gyn .tag{background:#f8e7ef;color:#a14b77}
 .alt{background:var(--bg)}
@@ -60,6 +65,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  .hero h1{font-size:2rem}
  nav a:not(.btn){display:none}
  .phone{width:220px}
+ nav .btn{padding:8px 14px;font-size:.9rem}
 }
 </style>
 </head>
@@ -68,14 +74,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <header>
  <div class="wrap">
   <a class="logo" href="#inicio">
-   <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2bb39a"/><path d="M28 14h8v14h14v8H36v14h-8V36H14v-8h14z" fill="#fff"/><circle cx="49" cy="15" r="5" fill="#f5c451"/></svg>
-   Medi<span>Wizz</span>
+   <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#2bb39a"/><path d="M12 18l8 28 12-20 12 20 8-28" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><circle cx="50" cy="12" r="5" fill="#f5c451"/></svg>
+   <b>Wizzard<span> AI</span></b>
   </a>
   <nav>
-   <a href="#productos">Productos</a>
-   <a href="#funciones">Funciones</a>
-   <a href="#como">Cómo funciona</a>
-   <a class="btn" href="#contacto">Solicitar demo</a>
+   <a href="#soluciones">Soluciones</a>
+   <a href="#salud">Salud</a>
+   <a href="#como">Cómo trabajamos</a>
+   <a class="btn" href="#contacto">Contáctenos</a>
   </nav>
  </div>
 </header>
@@ -83,27 +89,56 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <section class="hero" id="inicio">
  <div class="wrap">
   <div>
-   <h1>Su consultorio en orden, <em>con o sin internet</em>.</h1>
-   <p>Creamos software de gestión a la medida de cada especialidad: un sistema de escritorio que funciona sin conexión en su consultorio y una app Android para que sus pacientes reserven citas, vean su tratamiento y le escriban.</p>
+   <h1>Software que hace <em>funcionar su negocio</em>.</h1>
+   <p>Desarrollamos y operamos software como servicio para empresas de distintos rubros: salud, transporte, seguridad y más. Sistemas que siguen funcionando sin internet, conectados a la nube y a apps móviles para sus clientes.</p>
    <div class="actions">
-    <a class="btn" href="#contacto">Solicitar una demostración</a>
-    <a class="btn ghost" href="#productos">Ver productos</a>
+    <a class="btn" href="#contacto">Hablemos de su proyecto</a>
+    <a class="btn ghost" href="#soluciones">Ver soluciones</a>
    </div>
   </div>
-  <div class="phone"><img src="img/app-pacientes.jpg" alt="App de pacientes: próxima cita, tratamiento y accesos rápidos" width="420" height="934"></div>
+  <div class="phone"><img src="img/app-pacientes.jpg" alt="Ejemplo de app móvil desarrollada por Wizzard AI" width="420" height="934"></div>
  </div>
 </section>
 
-<section id="productos">
+<section id="soluciones">
  <div class="wrap">
-  <div class="kicker">Productos</div>
-  <h2>Hecho para su especialidad</h2>
-  <p class="lead">Cada producto se adapta al trabajo diario de la especialidad, con su propio sistema, sus usuarios y sus datos, separados del resto.</p>
+  <div class="kicker">Soluciones</div>
+  <h2>Una plataforma, muchos rubros</h2>
+  <p class="lead">Cada solución se adapta al trabajo diario de su sector, con sus propios usuarios y sus datos, separados de los demás clientes.</p>
+  <div class="grid g2">
+   <div class="card product">
+    <span class="tag">Disponible</span>
+    <h3>Salud</h3>
+    <p>Gestión de consultorios y clínicas: agenda, historia clínica, pagos y app de pacientes. Hoy en uso en odontología y ginecología.</p>
+   </div>
+   <div class="card product tr">
+    <span class="tag soon">Próximamente</span>
+    <h3>Transporte</h3>
+    <p>Control de flota, rutas, conductores y mantenimiento, con seguimiento desde el celular.</p>
+   </div>
+   <div class="card product sec">
+    <span class="tag soon">Próximamente</span>
+    <h3>Seguridad</h3>
+    <p>Gestión de guardias, turnos, rondas e incidentes, con reportes en tiempo real.</p>
+   </div>
+   <div class="card product custom">
+    <span class="tag">A la medida</span>
+    <h3>Su idea, nuestro software</h3>
+    <p>¿Su rubro no está en la lista? Diseñamos la solución con usted y la operamos como servicio mensual.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="alt" id="salud">
+ <div class="wrap">
+  <div class="kicker">Destacado: Wizzard Salud</div>
+  <h2>Consultorios en orden, con o sin internet</h2>
+  <p class="lead">Un sistema de escritorio para el consultorio y una app Android para los pacientes, trabajando juntos.</p>
   <div class="grid g2">
    <div class="card product">
     <span class="tag">Odontología</span>
-    <h3>MediWizz Dental</h3>
-    <p>Gestión completa para clínicas dentales con uno o varios doctores.</p>
+    <h3>Wizzard Dental</h3>
     <ul>
      <li>Agenda por doctor y solicitudes de cita desde la app</li>
      <li>Ficha del paciente e historia clínica</li>
@@ -113,8 +148,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
    </div>
    <div class="card product gyn">
     <span class="tag">Ginecología</span>
-    <h3>MediWizz Ginecología</h3>
-    <p>Pensado para el consultorio de una especialista, con colega y secretaria.</p>
+    <h3>Wizzard Ginecología</h3>
     <ul>
      <li>Agenda, aprobación de citas y avisos a la paciente</li>
      <li>Historia clínica ginecológica, controles y seguimiento</li>
@@ -126,55 +160,42 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  </div>
 </section>
 
-<section class="alt" id="funciones">
+<section id="como">
  <div class="wrap">
-  <div class="kicker">Funciones</div>
-  <h2>Dos aplicaciones que trabajan juntas</h2>
-  <p class="lead">El sistema de escritorio es el centro del consultorio. La app de pacientes lo conecta con quienes atiende.</p>
+  <div class="kicker">Cómo trabajamos</div>
+  <h2>Lo que tienen en común todas nuestras soluciones</h2>
+  <p class="lead">La misma base probada, adaptada a cada negocio.</p>
   <div class="grid g3">
    <div class="card">
     <div class="icon"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
     <h3>Funciona sin internet</h3>
-    <p>El sistema de escritorio guarda todo en la computadora del consultorio. Si se corta la conexión, usted sigue atendiendo.</p>
+    <p>El sistema principal trabaja en su oficina aunque se corte la conexión, y se sincroniza cuando vuelve.</p>
+   </div>
+   <div class="card">
+    <div class="icon"><svg viewBox="0 0 24 24"><path d="M17.5 19a4.5 4.5 0 1 0-1.4-8.8A6 6 0 0 0 4.5 12 3.5 3.5 0 0 0 6 19z"/></svg></div>
+    <h3>En la nube</h3>
+    <p>Servicios en la nube para lo que sus clientes y su equipo necesitan ver desde cualquier lugar.</p>
    </div>
    <div class="card">
     <div class="icon"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
-    <h3>App Android para pacientes</h3>
-    <p>Reservar y reprogramar citas, ver el tratamiento, pagos y mensajes. Ingreso con correo, Google o Outlook.</p>
-   </div>
-   <div class="card">
-    <div class="icon"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
-    <h3>Recordatorios y avisos</h3>
-    <p>Sus pacientes reciben avisos cuando una cita se aprueba, cambia o se acerca. Menos ausencias.</p>
+    <h3>Apps móviles</h3>
+    <p>Apps Android para sus clientes y su personal, con ingreso por correo, Google o Outlook.</p>
    </div>
    <div class="card">
     <div class="icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M17 11l2 2 4-4"/></svg></div>
     <h3>Usuarios y roles</h3>
-    <p>Administrador, un perfil por doctor, secretaria y soporte. Cada uno ve solo lo que necesita.</p>
+    <p>Cada persona ve solo lo que necesita: administración, personal, soporte.</p>
    </div>
    <div class="card">
     <div class="icon"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
     <h3>Datos seguros</h3>
-    <p>La información clínica queda en su consultorio. Solo lo que el paciente necesita ver se sincroniza con la nube.</p>
+    <p>Sus datos sensibles se quedan con usted. Solo se sincroniza lo necesario.</p>
    </div>
    <div class="card">
     <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
-    <h3>Reportes y monitoreo</h3>
-    <p>Ingresos, pagos y actividad del sistema, con un perfil de soporte que revisa el estado sin ver datos de pacientes.</p>
+    <h3>Plan mensual</h3>
+    <p>Pague por mes en bolivianos, con soporte, monitoreo y actualizaciones incluidos.</p>
    </div>
-  </div>
- </div>
-</section>
-
-<section id="como">
- <div class="wrap">
-  <div class="kicker">Cómo funciona</div>
-  <h2>De la instalación al primer paciente</h2>
-  <p class="lead">Nos encargamos de todo para que usted solo tenga que atender.</p>
-  <div class="grid g3 steps">
-   <div class="step"><h3>Instalamos</h3><p class="lead" style="margin:0">Instalamos el sistema en la computadora de su consultorio y cargamos sus usuarios.</p></div>
-   <div class="step"><h3>Capacitamos</h3><p class="lead" style="margin:0">Le entregamos un manual en español y capacitamos a su equipo.</p></div>
-   <div class="step"><h3>Conectamos</h3><p class="lead" style="margin:0">Sus pacientes descargan la app y empiezan a pedir citas en línea.</p></div>
   </div>
  </div>
 </section>
@@ -183,17 +204,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
  <div class="wrap">
   <div class="band">
    <div>
-    <h2>¿Quiere verlo en su consultorio?</h2>
-    <p>Planes mensuales en bolivianos, con soporte y actualizaciones incluidos. Le mostramos una demostración sin compromiso.</p>
+    <h2>¿Tiene un negocio que organizar?</h2>
+    <p>Cuéntenos qué necesita y le mostramos una demostración sin compromiso.</p>
    </div>
-   <a class="btn" href="mailto:contacto@mediwizz.com?subject=Solicitud%20de%20demostraci%C3%B3n">Escríbanos</a>
+   <a class="btn" href="mailto:contacto@wizzard-ia.com?subject=Quiero%20saber%20m%C3%A1s">Escríbanos</a>
   </div>
  </div>
 </section>
 
 <footer>
  <div class="wrap">
-  <div>© 2026 MediWizz · Software para consultorios y clínicas</div>
+  <div>© 2026 Wizzard AI · Software como servicio</div>
   <div>Bolivia</div>
  </div>
 </footer>
