@@ -198,12 +198,13 @@ copy.onclick = async () => {
 };
 
 /* ---------- Ciclo ---------- */
-let draw = null;
+let draw = null, before = '';
 function frame(now) {
   requestAnimationFrame(frame);
   y = calm ? scrollY : mix(y, scrollY, 0.16);
   if (Math.abs(y - scrollY) < 0.3) y = scrollY;
-  paintBackground(); moveText(); tilt();
+  const key = [y, scrollY, vw, vh, calm, strip.scrollLeft, shots.scrollLeft, SCENES.at(-1).top].join();
+  if (key !== before) { before = key; paintBackground(); moveText(); tilt(); }
   draw?.(now);
 }
 measure();
@@ -211,9 +212,21 @@ new ResizeObserver(measure).observe(document.body);
 addEventListener('resize', measure);
 requestAnimationFrame(frame);
 
+// Sin tarjeta gráfica, los bloques esperan al primer gesto; mientras tanto se ve la portada ya dibujada.
+const software = (() => {
+  const g = document.createElement('canvas').getContext('webgl2');
+  if (!g) return false; // sin WebGL start() falla enseguida y queda la portada fija
+  const info = g.getExtension('WEBGL_debug_renderer_info');
+  const name = String(g.getParameter(info ? info.UNMASKED_RENDERER_WEBGL : g.RENDERER));
+  g.getExtension('WEBGL_lose_context')?.loseContext();
+  return /swiftshader|llvmpipe|softpipe|basic render|software/i.test(name);
+})();
+if (software && !scrollY) await new Promise((go) => ['scroll', 'pointermove', 'pointerdown', 'keydown', 'touchstart'].forEach((n) => addEventListener(n, go, { once: true, passive: true })));
+else await new Promise((go) => (window.requestIdleCallback ? requestIdleCallback(go, { timeout: 500 }) : setTimeout(go, 50)));
+
 try {
   const { start } = await import('./blocks.js');
-  draw = await start({ SCENES, T, events, morph, within, progress, isCalm: () => calm, view: () => ({ vw, vh, y }) });
+  draw = await start({ SCENES, T, events, morph, within, progress, software, isCalm: () => calm, view: () => ({ vw, vh, y }) });
   build(); count();
   root.classList.add('ready'); // el dibujo plano cede el lugar a los bloques
 } catch (err) {

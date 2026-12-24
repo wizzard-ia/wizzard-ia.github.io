@@ -67,7 +67,7 @@ nav a:hover,.lang:hover,footer a:hover,footer button:hover{text-decoration:under
 @keyframes rise{from{translate:0 24%;clip-path:inset(0 0 100% 0)}}
 .calm .behind{animation:none}
 #inicio .slot{height:100%;position:relative}
-.still{position:absolute;z-index:var(--z-blocks);inset:4% 0;width:100%;height:92%}
+.still{position:absolute;z-index:var(--z-blocks);inset:0;width:100%;height:100%;object-fit:contain}
 .ready .still{display:none}
 .in.hero{padding:0;display:flex;justify-content:space-between;align-items:end;gap:var(--s4)}
 .hero>div{max-width:25em;display:grid;gap:18px;justify-items:start}
