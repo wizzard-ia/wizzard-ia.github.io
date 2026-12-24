@@ -198,13 +198,16 @@ copy.onclick = async () => {
 };
 
 /* ---------- Ciclo ---------- */
+const up = $('.up'), footer = $('footer');
+// Aparece al dejar la portada y se va al llegar al pie, que ya tiene su propio enlace.
+const showUp = () => up.classList.toggle('on', scrollY > vh * 0.8 && footer.getBoundingClientRect().top > vh);
 let draw = null, before = '';
 function frame(now) {
   requestAnimationFrame(frame);
   y = calm ? scrollY : mix(y, scrollY, 0.16);
   if (Math.abs(y - scrollY) < 0.3) y = scrollY;
   const key = [y, scrollY, vw, vh, calm, strip.scrollLeft, shots.scrollLeft, SCENES.at(-1).top].join();
-  if (key !== before) { before = key; paintBackground(); moveText(); tilt(); }
+  if (key !== before) { before = key; paintBackground(); moveText(); tilt(); showUp(); }
   draw?.(now);
 }
 measure();

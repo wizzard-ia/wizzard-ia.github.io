@@ -12,7 +12,7 @@
   /* movimiento */
   --fast:.2s;--mid:.35s;--slow:.9s;--out:cubic-bezier(.2,.8,.2,1);
   /* capas */
-  --z-title:1;--z-blocks:2;--z-content:3;--z-header:10;--z-skip:20;
+  --z-title:1;--z-blocks:2;--z-content:3;--z-up:5;--z-header:10;--z-skip:20;
 }
 @supports(height:100svh){:root{--vh:100svh}}
 *{box-sizing:border-box;min-width:0}
@@ -200,6 +200,12 @@ details p{padding:0 44px 22px 0}
 .plain{background:none;border:0;min-height:54px;text-align:left;font-weight:600;text-decoration:underline;text-underline-offset:5px;font-size:18px}
 .letter .btn{font-size:18px}
 
+/* Volver arriba: blanco con borde oscuro para verse sobre los cuatro fondos; en escritorio cabe en el margen */
+.up{position:fixed;z-index:var(--z-up);right:max(12px,calc((var(--pad) - var(--touch))/2),env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));width:var(--touch);height:var(--touch);display:grid;place-items:center;border:var(--line) var(--ink);border-radius:var(--r);background:var(--white);color:var(--ink);transition:transform var(--fast) var(--out),opacity var(--fast),visibility var(--fast)}
+.up svg{width:24px}
+.up:hover{transform:translateY(-3px)}.up:active{transform:translateY(1px)}
+.up:focus-visible{outline-color:var(--ink);box-shadow:0 0 0 3px var(--white)}
+.js .up:not(.on){opacity:0;visibility:hidden}
 footer{position:relative;z-index:var(--z-content);background:var(--ink);color:#fff;display:flex;flex-wrap:wrap;gap:var(--s1) 32px;align-items:center;padding:20px var(--pad);font-size:16px}
 footer span{margin-right:auto}
 footer button{background:none;border:0;padding:0}
