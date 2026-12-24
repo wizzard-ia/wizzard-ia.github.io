@@ -207,6 +207,8 @@ export async function start({ SCENES, T, events, morph, within, isCalm: asked, v
   }
 
   if (lite) { sun.castShadow = false; ratio = 0.8; }
+  let trial = null, heavy = false, capped = false;
+  const sharpness = (to) => { ratio = to; renderer.setPixelRatio(to); busy = true; };
   let busy = true, shown = 0, seen = '', last = 0, slow = 0, frames = 0, still = '', count = 0, warm = 0, idle = 0, drawn = null;
   for (let i = 0; i < N * 3; i++) if (!isCalm()) push[i] = (rnd[i] - 0.5) * 2.2; // entrada: las piezas encajan
   idleRun(prepare);
@@ -215,7 +217,19 @@ export async function start({ SCENES, T, events, morph, within, isCalm: asked, v
       lite = true; ratio = Math.min(ratio, 0.8); renderer.setPixelRatio(ratio); sun.castShadow = false; push.fill(0); speed.fill(0);
     }
     // Resolución adaptable: si el equipo no llega a unos 45 cuadros por segundo, baja la nitidez y luego las sombras.
-    if (!lite && last && now - last < 200) { slow += now - last; if (++frames === 45) { if (slow / 45 > 22 && ratio > 0.8) { ratio = Math.max(0.8, ratio * 0.8); renderer.setPixelRatio(ratio); } else if (slow / 45 > 30) sun.castShadow = false; slow = frames = 0; } }
+    // Antes prueba un instante con muchos menos píxeles: si el ritmo no mejora, el límite es otro (ahorro de batería,
+    // pantalla de 30 Hz) y se queda con la calidad completa.
+    if (!capped && !isCalm() && count === 7 && now - last < 200) {
+      slow += now - last;
+      if (++frames === (trial ? 20 : 45)) {
+        const pace = slow / frames;
+        if (trial) { capped = pace > trial.pace * 0.85; heavy = !capped; sharpness(trial.ratio); trial = null; }
+        else if (pace > 22 && !heavy) { trial = { pace, ratio }; sharpness(0.5); }
+        else if (pace > 22 && ratio > 0.8) sharpness(Math.max(0.8, ratio * 0.8));
+        else if (pace > 30) sun.castShadow = false;
+        slow = frames = 0;
+      }
+    }
     last = now;
     const H = resize(), calm = isCalm();
     let k = 0;
@@ -235,7 +249,7 @@ export async function start({ SCENES, T, events, morph, within, isCalm: asked, v
     const { vw, y } = view(), has = (n) => A.shape === n || B.shape === n;
     // En reposo solo queda un vaivén lento: 30 cuadros por segundo bastan. Al moverse algo, vuelve a la velocidad de la pantalla.
     const state = [y, p, k, mouse.x, mouse.y, mouse.on, H, vw].join();
-    if (!calm && !busy && state === seen && now - shown < 30) return;
+    if (!calm && !busy && state === seen && now - shown < 24) return;
     busy = state !== seen || Object.keys(goals).length > 0; seen = state; shown = now;
     settle(); if (has('stairs')) lightStairs();
     const gap = has('layers') ? openLayers() : 0;
