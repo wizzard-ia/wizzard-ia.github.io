@@ -1,114 +1,274 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080d13">
-  <meta name="description" content="Wizzard AI builds tailored SaaS solutions for businesses in Bolivia, from healthcare and automotive to CRM and operations.">
+  <title>Wizzard AI | Software that takes the shape of your business</title>
+  <meta name="description" content="Wizzard AI builds tailored software for businesses in Bolivia: healthcare, automotive, customer management and more. Desktop, web and Android apps.">
+  <meta name="theme-color" content="#29c5a7">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Wizzard AI | Software for real work">
-  <meta property="og:description" content="Tailored SaaS for healthcare, automotive, CRM, and more. Software built around the way your business works.">
+  <meta property="og:title" content="Wizzard AI | Software that takes the shape of your business">
+  <meta property="og:description" content="Tailored software for healthcare, automotive, customer management and more. The same pieces, put together your way.">
   <meta property="og:url" content="https://wizzard-ia.github.io/en.html">
-  <meta property="og:image" content="https://wizzard-ia.github.io/img/app-pacientes.jpg">
+  <meta property="og:image" content="https://wizzard-ia.github.io/img/portada.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A W made of white blocks in front of the name Wizzard">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://wizzard-ia.github.io/en.html">
   <link rel="alternate" hreflang="es-BO" href="https://wizzard-ia.github.io/">
   <link rel="alternate" hreflang="en" href="https://wizzard-ia.github.io/en.html">
   <link rel="alternate" hreflang="x-default" href="https://wizzard-ia.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080d13'/%3E%3Cpath d='M12 18l8 28 12-20 12 20 8-28' fill='none' stroke='%233dd5b3' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='12' r='5' fill='%23f5c451'/%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://wizzard-ia.github.io/#org","name":"Wizzard AI","url":"https://wizzard-ia.github.io/","description":"Tailored software for clinics, workshops, sales teams and other businesses.","areaServed":{"@type":"Country","name":"Bolivia"}},
+    {"@type":"WebSite","name":"Wizzard AI","url":"https://wizzard-ia.github.io/en.html","inLanguage":"en","publisher":{"@id":"https://wizzard-ia.github.io/#org"}},
+    {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Would it work for my industry?", "acceptedAnswer": {"@type": "Answer", "text": "If your work involves customers, a schedule, tasks or payments, probably yes. We confirm it after seeing how your team works."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "The desktop program does, because it keeps the data on the office computer. The app and the web version need a connection."}}, {"@type": "Question", "name": "Where is my data kept?", "acceptedAnswer": {"@type": "Answer", "text": "On your computer, in the cloud or both, depending on what you need. We explain it and agree on it before installing."}}, {"@type": "Question", "name": "Will my customers get an app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if your project needs one. We make Android apps and web versions that open on any phone."}}, {"@type": "Question", "name": "How do I pay?", "acceptedAnswer": {"@type": "Answer", "text": "With a monthly amount, as a service. It depends on what your system includes and we agree on it before starting."}}]}
+  ]}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307141b'/%3E%3Cpath d='M12 18l8 28 12-20 12 20 8-28' fill='none' stroke='%2329c5a7' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='12' r='5' fill='%23f5c451'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-  <title>Wizzard AI | Software for real work</title>
+  <script>document.documentElement.classList.add('js')</script>
+  <script type="module" src="app.js"></script>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Skip to content</a>
+<a class="skip" href="#contenido">Skip to content</a>
+<div id="bg" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="Wizzard AI, go to homepage">
-        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#29c5a7"/><path d="M12 18l8 28 12-20 12 20 8-28" fill="none" stroke="#07141b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="12" r="5" fill="#f5c451"/></svg>
-        <span>Wizzard <strong>AI</strong></span>
-      </a>
+<header id="top">
+  <a class="brand" href="#inicio" aria-label="Wizzard AI, go to top">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 18l8 28 12-20 12 20 8-28" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="52" cy="9" r="5.5" fill="currentColor"/></svg>
+    <span>Wizzard AI</span>
+  </a>
+  <nav id="menu" aria-label="Main navigation">
+    <a href="#soluciones">Solutions</a>
+    <a href="#proceso">Process</a>
+    <a href="#galeria">The product</a>
+    <a href="#modalidades">Options</a>
+    <a href="#preguntas">Questions</a>
+    <a class="alt" href="index.html" lang="es" hreflang="es">Español</a>
+  </nav>
+  <a class="lang" href="index.html" lang="es" hreflang="es" aria-label="ES, cambiar a español">ES</a>
+  <a class="btn small" href="#contacto">Let’s talk</a>
+  <button id="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i></button>
+</header>
 
-      <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#soluciones">Solutions</a>
-        <a href="#producto">Products</a>
-        <a href="#enfoque">Our approach</a>
-      </nav>
+<main id="contenido">
 
-      <div class="language-switch" role="group" aria-label="Language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg><a href="index.html" lang="es" hreflang="es-BO" aria-label="Cambiar a español">ES</a><span aria-current="page">EN</span></div>
-      <a class="header-contact" href="#contacto">Let's talk <span aria-hidden="true">↗</span></a>
-      <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
-        <span></span><span></span>
-      </button>
+<section id="inicio" class="teal">
+  <div class="behind" aria-hidden="true">Wizzard</div>
+  <div class="slot"><svg class="still" viewBox="0 0 64 56" aria-hidden="true"><path d="M12 18l8 28 12-20 12 20 8-28" fill="none" stroke="#fff" stroke-width="8"/><circle cx="54" cy="6" r="6" fill="#f5c451"/></svg></div>
+  <div class="in hero">
+    <h1>Software that takes the shape of your business</h1>
+    <div>
+      <p>Designed in Bolivia for clinics, workshops, sales teams and whatever it is you do.</p>
+      <a class="btn" href="#contacto">Let’s talk about your project</a>
     </div>
-    <nav class="mobile-nav" id="mobile-menu" aria-label="Mobile navigation" hidden>
-      <a href="#soluciones">Solutions</a>
-      <a href="#producto">Products</a>
-      <a href="#enfoque">Our approach</a>
-      <a href="#contacto">Contact</a>
-    </nav>
-  </header>
+  </div>
+</section>
 
-  <main id="contenido">
-    <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> WIZZARD AI · BOLIVIA</p>
-          <h1 id="hero-title">SaaS built around <em>your business.</em></h1>
-          <p class="hero-lead">We build software for businesses across industries: healthcare, automotive, customer management, and beyond. Every product starts with how your team works, rather than a generic template.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#contacto">Let's discuss your project <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#soluciones">Explore solutions <span aria-hidden="true">↓</span></a>
-          </div>
-          <p class="hero-note">Healthcare <span aria-hidden="true">·</span> Automotive <span aria-hidden="true">·</span> CRM <span aria-hidden="true">·</span> Custom solutions</p>
-        </div>
+<section id="soluciones" class="white long">
+  <div class="pin demo">
+    <div class="slot"></div>
+    <article class="slide">
+      <h2>The same pieces build a clinic</h2>
+      <p>Schedule, clinical records, payments and an app where patients book. We already work with dentistry and gynecology.</p>
+      <p class="state">Our own product: Wizzard Salud</p>
+    </article>
+    <article class="slide">
+      <h2>Or a repair shop</h2>
+      <p>Vehicles, work orders, parts and a message to the customer when the car is ready.</p>
+      <p class="state">Designed with each business</p>
+    </article>
+    <article class="slide on-dark">
+      <h2>Or a sales team</h2>
+      <p>Opportunities, conversations and tasks in the order your team sells, with no extra steps.</p>
+      <p class="state">Designed with each business</p>
+    </article>
+  </div>
+</section>
 
-        <div class="hero-visual" aria-label="Concept view of a Wizzard AI desktop solution and a healthcare mobile app example">
-          <div class="ambient ambient-one"></div>
-          <div class="ambient ambient-two"></div>
-          <div class="desktop-preview">
-            <div class="preview-topbar"><span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Wizzard AI</span><span class="preview-topbar-right">Concept view</span></div>
-            <div class="preview-body">
-              <div class="preview-sidebar"><span class="sidebar-symbol">W</span><span class="sidebar-line active"></span><span class="sidebar-line"></span><span class="sidebar-line short"></span><span class="sidebar-line"></span></div>
-              <div class="preview-content"><div class="preview-kicker">OPERATIONS OVERVIEW</div><div class="preview-heading">Everything in place<span>Sample view</span></div><div class="preview-stats"><div><strong>08</strong><span>Tasks today</span></div><div><strong>03</strong><span>Teams</span></div><div><strong>02</strong><span>Pending</span></div></div><div class="preview-agenda"><div><span class="time">09:00</span><span class="appointment"><i></i>New customer</span><span class="preview-pill">On track</span></div><div><span class="time">10:30</span><span class="appointment"><i></i>Follow-up</span><span class="preview-pill muted">In progress</span></div><div><span class="time">11:45</span><span class="appointment"><i></i>Team review</span><span class="preview-pill">On track</span></div></div></div>
-            </div>
-          </div>
-          <div class="mobile-preview"><img src="img/app-pacientes.jpg" alt="Example of a Spanish-language healthcare mobile app" width="420" height="934" fetchpriority="high"></div>
-          <div class="visual-caption"><span class="caption-dot"></span> Mobile example from healthcare</div>
-        </div>
+
+<section id="problema" class="yellow long">
+  <div class="slot wide"></div>
+  <div class="pin idea">
+    <article><h2>Today it’s all <span>scattered</span></h2><p>Appointments in a notebook, payments in a spreadsheet, customers in a chat and the rest in someone’s memory.</p></article>
+    <article><h2>Better all <span>together</span></h2><p>One system where every appointment leads to its customer, their history and their payment.</p></article>
+    <div class="slot"></div>
+  </div>
+</section>
+
+<section id="por-dentro" class="white long">
+  <div class="pin layers">
+    <h2>Inside, it’s four layers</h2>
+    <div class="slot"></div>
+    <svg class="wires" aria-hidden="true"><path/><path/><path/><path/></svg>
+    <ol>
+      <li><b>App for your customers</b><span>They book, check and write to you from Android or the browser.</span></li>
+      <li><b>Your team’s screen</b><span>On the office computer or on the web, with the same screens.</span></li>
+      <li><b>Rules and permissions</b><span>Each role sees and changes only its part.</span></li>
+      <li><b>Your data</b><span>On your computer, in the cloud or both. You decide before we install.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="comparar" class="ink">
+  <div class="in duo">
+    <div class="slot"></div>
+    <div>
+      <h2>One appointment, two ways</h2>
+      <div class="tabs" role="group" aria-label="Moment of the appointment"></div>
+      <dl class="versus" aria-live="polite">
+        <div><dt>With a phone and a notebook</dt><dd id="old"></dd></div>
+        <div class="new"><dt>With your system</dt><dd id="new"></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="proceso" class="teal long">
+  <div class="pin process">
+    <h2>How we work</h2>
+    <div class="view" tabindex="-1"><ol class="track">
+      <li><h3>We watch</h3><p>We look at a real working day: what gets written down, who decides and where time is lost.</p></li>
+      <li><h3>We build</h3><p>We show you working screens. You try them and we fix them before installing.</p></li>
+      <li><h3>We install</h3><p>We leave everything running at your business, with users created and a manual in Spanish.</p></li>
+      <li><h3>We look after it</h3><p>We watch the system’s health, give support and adjust it when your business changes.</p></li>
+    </ol></div>
+    <div class="slot"></div>
+  </div>
+</section>
+
+<section id="horas" class="white">
+  <div class="in duo">
+    <div class="slot"></div>
+    <div>
+      <h2>How many hours go into arranging appointments?</h2>
+      <p>Enter your numbers. Each block is one hour a month; the yellow ones are those you could get back.</p>
+      <div class="calc">
+        <div class="lab"><label for="c1">Appointments per day</label><output for="c1"></output></div><input id="c1" type="range" min="1" max="60" value="18">
+        <div class="lab"><label for="c2">Minutes to arrange each one</label><output for="c2"></output></div><input id="c2" type="range" min="1" max="15" value="6">
+        <div class="lab"><label for="c3">Working days per month</label><output for="c3"></output></div><input id="c3" type="range" min="1" max="30" value="22">
+        <div class="lab"><label for="c4">Customers who would book themselves</label><output for="c4"></output></div><input id="c4" type="range" min="0" max="100" step="5" value="50">
       </div>
-    </section>
+      <p class="result" aria-live="polite"><b id="h1"></b><span id="h2"></span></p>
+      <p class="fine">The sum: appointments × minutes × days ÷ 60. Hours you could recover are the share of customers you think would book themselves. It is not a promised result.</p>
+    </div>
+  </div>
+</section>
 
-    <section class="intro-section" id="soluciones" aria-labelledby="solutions-title">
-      <div class="container">
-        <div class="section-heading split-heading"><div><p class="eyebrow">01 / SOLUTIONS</p><h2 id="solutions-title">One company. <em>Many solutions.</em></h2></div><p>We build software as a service for different workflows, shaped by the needs of each business and the people who use it.</p></div>
+<section id="galeria" class="yellow">
+  <div class="in gallery">
+    <div class="top"><h2>This is what it looks like</h2><div class="arrows"><button type="button" id="prev" aria-label="Previous screen">←</button><button type="button" id="next" aria-label="Next screen">→</button></div></div>
+    <ul id="shots" tabindex="0" aria-label="Wizzard Salud screens">
+      <li><figure><img src="img/panel-inicio.webp" width="1400" height="875" loading="lazy" alt="Home screen with today’s appointments, their status and pending balances"><figcaption><b>The day at a glance</b> Who arrived, who is waiting and what is still to be paid.</figcaption></figure></li>
+      <li><figure><img src="img/panel-agenda.webp" width="1400" height="875" loading="lazy" alt="Day schedule with one column per professional"><figcaption><b>Everyone’s schedule</b> One column per professional, by day, week or month.</figcaption></figure></li>
+      <li><figure><img src="img/panel-historia.webp" width="1400" height="875" loading="lazy" alt="Clinical record with medical alerts, history and medication"><figcaption><b>The record, with its alerts</b> Every correction is logged.</figcaption></figure></li>
+      <li class="tall"><figure><img src="img/app-profesional.webp" width="560" height="1244" loading="lazy" alt="Professional’s app with their schedule and one appointment to approve"><figcaption><b>The professional’s app</b> See the day and approve requests.</figcaption></figure></li>
+      <li class="tall"><figure><img src="img/app-paciente.webp" width="560" height="1244" loading="lazy" alt="Patient app with the next appointment and treatment"><figcaption><b>The patient’s app</b> Book, reschedule and write.</figcaption></figure></li>
+    </ul>
+    <p class="fine">Real Wizzard Salud screens for dentistry, in Spanish and with demo data.</p>
+    <div class="slot"></div>
+  </div>
+</section>
 
-        <div class="solution-feature" id="producto">
-          <div class="feature-copy"><span class="tag tag-teal"><span class="tag-dot"></span> Software as a service, tailored to you</span><p class="feature-index">WIZZARD AI / A FLEXIBLE APPROACH</p><h3>Technology that fits your business.</h3><p>From the first customer conversation to daily team operations, we design workflows, roles, and tools around the way each business works.</p><a class="text-link" href="#contacto">Let's discuss your idea <span aria-hidden="true">↗</span></a></div>
-          <div class="feature-graphic" aria-hidden="true"><div class="graphic-orbit orbit-one"></div><div class="graphic-orbit orbit-two"></div><div class="graphic-core"><span class="core-mark">W</span><span>WIZZARD<br>AI</span></div><div class="graphic-chip chip-top">Operations <span>↗</span></div><div class="graphic-chip chip-bottom">Customers and teams <span>●</span></div></div>
-        </div>
+<section id="armar" class="teal">
+  <div class="in name">
+    <h2>Now build yours</h2>
+    <div class="slot"></div>
+    <div class="ask">
+      <label for="biz">Your business name</label>
+      <input id="biz" type="text" maxlength="14" autocomplete="off" spellcheck="false" placeholder="Type it here">
+      <fieldset><legend>The pieces you need</legend><div id="mods"></div></fieldset>
+      <p id="sum" aria-live="polite"></p>
+      <a class="btn" href="#contacto">Add it to my message</a>
+    </div>
+  </div>
+</section>
 
-        <div class="product-grid">
-          <article class="product-card"><div class="product-card-top"><span>01 / HEALTHCARE</span><span class="small-arrow" aria-hidden="true">↗</span></div><h3>Wizzard Salud</h3><p>Solutions for practices and clinics, covering scheduling, records, and follow-up. Our work includes dentistry and gynecology projects.</p><span class="product-foot">A product line in development</span></article>
-          <article class="product-card"><div class="product-card-top"><span>02 / AUTOMOTIVE</span><span class="small-arrow" aria-hidden="true">↗</span></div><h3>Automotive</h3><p>Tailored software to organize customers, services, vehicles, and the work of service or sales teams.</p><span class="product-foot">Designed around each business</span></article>
-          <article class="product-card"><div class="product-card-top"><span>03 / CUSTOMER RELATIONSHIPS</span><span class="small-arrow" aria-hidden="true">↗</span></div><h3>CRM</h3><p>Tools to track opportunities, conversations, and tasks, adapted to your company's sales process.</p><span class="product-foot">Built for your sales workflow</span></article>
-          <article class="product-card"><div class="product-card-top"><span>04 / CUSTOM SOLUTIONS</span><span class="small-arrow" aria-hidden="true">↗</span></div><h3>Your next challenge</h3><p>If your industry needs its own tool, we start with the problem and design the service with your team.</p><span class="product-foot">Tell us what you need to solve</span></article>
-        </div>
+<section id="modalidades" class="ink">
+  <div class="in duo flip">
+    <div>
+      <h2>Three ways to use it</h2>
+      <p>You can combine them. Payment is monthly and depends on what your system includes.</p>
+      <table>
+        <thead><tr id="modes"><th scope="col"><button type="button">Desktop</button></th><th scope="col"><button type="button">Web</button></th><th scope="col"><button type="button">App</button></th></tr></thead>
+        <tbody>
+          <tr class="q"><th scope="colgroup" colspan="3">Who uses it?</th></tr><tr><td>Your team</td><td>Your team</td><td>Your customers and professionals</td></tr>
+          <tr class="q"><th scope="colgroup" colspan="3">Where does it open?</th></tr><tr><td>Windows computer</td><td>Any browser</td><td>Android or browser</td></tr>
+          <tr class="q"><th scope="colgroup" colspan="3">Does it work offline?</th></tr><tr><td>Yes</td><td>No</td><td>No</td></tr>
+          <tr class="q"><th scope="colgroup" colspan="3">Where is the data kept?</th></tr><tr><td>On that computer</td><td>In the cloud</td><td>In the cloud</td></tr>
+        </tbody>
+      </table>
+      <a class="btn" id="want" href="#contacto">I want the desktop version</a>
+    </div>
+    <div class="slot"></div>
+  </div>
+</section>
 
-        <div class="future-strip"><div><p class="eyebrow">MORE POSSIBILITIES</p><h3>We also explore other industries.</h3></div><div class="future-items"><span>Transport <small>Exploring</small></span><span>Security <small>Exploring</small></span><span>Operations <small>Tailored</small></span></div></div>
-      </div>
-    </section>
+<section id="preguntas" class="yellow">
+  <div class="in duo flip">
+    <div>
+      <h2>What people usually ask us</h2>
+      <details name="faq" open><summary>Would it work for my industry?</summary><p>If your work involves customers, a schedule, tasks or payments, probably yes. We confirm it after seeing how your team works.</p></details>
+      <details name="faq"><summary>Does it work offline?</summary><p>The desktop program does, because it keeps the data on the office computer. The app and the web version need a connection.</p></details>
+      <details name="faq"><summary>Where is my data kept?</summary><p>On your computer, in the cloud or both, depending on what you need. We explain it and agree on it before installing.</p></details>
+      <details name="faq"><summary>Will my customers get an app?</summary><p>Yes, if your project needs one. We make Android apps and web versions that open on any phone.</p></details>
+      <details name="faq"><summary>How do I pay?</summary><p>With a monthly amount, as a service. It depends on what your system includes and we agree on it before starting.</p></details>
+    </div>
+    <div class="slot"></div>
+  </div>
+</section>
 
-    <section class="approach-section" id="enfoque" aria-labelledby="approach-title"><div class="container"><div class="section-heading"><p class="eyebrow">02 / OUR APPROACH</p><h2 id="approach-title">Software that fits <em>the way you work.</em></h2><p>We start with real operations and design an experience for everyone involved, from administrators to mobile app users.</p></div><div class="approach-grid"><article><span class="approach-number">01</span><div class="approach-icon" aria-hidden="true">◫</div><h3>Understand the everyday</h3><p>We map tasks, decisions, and friction points before defining screens or automations.</p></article><article><span class="approach-number">02</span><div class="approach-icon" aria-hidden="true">⌘</div><h3>Design for each role</h3><p>Teams see what they need to act. Customers get a simple way to interact with the business.</p></article><article><span class="approach-number">03</span><div class="approach-icon" aria-hidden="true">↗</div><h3>Improve as you grow</h3><p>We review real usage and improve the solution with the business, step by step.</p></article></div></div></section>
+<section id="contacto" class="teal">
+  <div class="in duo">
+    <div class="slot"></div>
+    <div>
+      <h2>The pieces are ready. All they need is your shape.</h2>
+      <p>Tell us how you work today and we’ll show you how it could fit together.</p>
+      <form id="contact" class="letter">
+        <label for="f1">My name is</label><input id="f1" type="text" maxlength="60" autocomplete="name" placeholder="your name">
+        <label for="f2">and I work in</label><select id="f2"><option>healthcare</option><option>automotive</option><option>sales</option><option>transport</option><option>security</option><option>another industry</option></select>
+        <label for="f3">I want to solve</label><textarea id="f3" rows="3" maxlength="600" placeholder="for example: appointments are written on paper and get lost"></textarea>
+        <button class="btn" type="submit">Send by email</button>
+        <button class="plain" id="copy" type="button">Copy message</button>
+      </form>
+      <p class="fine">Your email opens with the message ready. You can also write to <a id="mail" href="mailto:matias6@gmail.com">matias6@gmail.com</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
 
-    <section class="contact-section" id="contacto" aria-labelledby="contact-title"><div class="container"><div class="contact-panel"><div class="contact-grid" aria-hidden="true"></div><div class="contact-content"><p class="eyebrow">03 / LET'S TALK</p><h2 id="contact-title">Tell us the challenge.<br><em>Let's design the solution.</em></h2><p>Let's talk about how your team works and what could work better. We'll show you an approach that fits your project.</p><a class="button button-primary" href="mailto:contacto@wizzard-ia.com?subject=Let%27s%20discuss%20my%20project">Email us <span aria-hidden="true">↗</span></a><a class="contact-email" href="mailto:contacto@wizzard-ia.com">contacto@wizzard-ia.com</a></div><div class="contact-mark" aria-hidden="true">W<span>.</span></div></div></div></section>
-  </main>
+<footer>
+  <span>© 2026 Wizzard AI, Bolivia</span>
+  <a href="#soluciones">Solutions</a>
+  <a href="#preguntas">Questions</a>
+  <a href="index.html" lang="es" hreflang="es">Español</a>
+  <button id="calm" type="button" aria-pressed="false">Reduce motion</button>
+  <a href="#inicio">Back to top</a>
+</footer>
 
-  <footer class="site-footer"><div class="container footer-inner"><div><a class="brand footer-brand" href="#inicio" aria-label="Wizzard AI, back to top"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#29c5a7"/><path d="M12 18l8 28 12-20 12 20 8-28" fill="none" stroke="#07141b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="50" cy="12" r="5" fill="#f5c451"/></svg><span>Wizzard <strong>AI</strong></span></a><p>Software for real work.</p></div><div class="footer-right"><a href="mailto:contacto@wizzard-ia.com">Contact</a><span>Bolivia · © 2026 Wizzard AI</span></div></div></footer>
+<script type="application/json" id="t">{
+ "idea":"Your idea",
+ "steps":[
+  {"n":"Book it","a":"The customer calls during opening hours and someone looks for a gap in the notebook.","b":"The customer requests a free slot from the app, at any time."},
+  {"n":"Confirm it","a":"Someone calls back or writes to them one by one.","b":"You approve with one tap and the customer is notified, with a note if needed."},
+  {"n":"Move it","a":"It’s crossed out, rewritten and someone has to remember to tell people.","b":"The customer asks for another time in the app and the schedule stays up to date."},
+  {"n":"Look it up","a":"Someone has to find the folder from the last visit.","b":"Type the name and open the record with appointments, history and payments."}],
+ "mods":["Schedule","Customer record","Payments","Customer app","Messages","Roles and permissions"],
+ "sum":"{n}: {m}.","sumNone":"Choose at least one piece.",
+ "modes":["the desktop version","the web version","the app"],"want":"I want {m}",
+ "hours":["{n} hour a month","{n} hours a month"],"back":"You could get back {n} with bookings from the app.",
+ "subject":"I want to build my system",
+ "msg":"Hello, my name is {a} and I work in {b}. I want to solve: {c}","blank":"(to fill in)",
+ "msgBiz":"My business: {n}","msgMods":"Pieces I need: {n}","msgMode":"I am interested in {n}.",
+ "msgHours":"According to the calculator, arranging appointments takes us about {n} hours a month.",
+ "copied":"Message copied","copyFail":"Could not copy"
+}</script>
 </body>
 </html>
